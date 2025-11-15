@@ -1,0 +1,19 @@
+{
+  "name": "kenji-claude-toolkit",
+  "version": "1.0.0",
+  "description": "Comprehensive Claude Code toolkit with MCPs for context7, playwright, supabase, and chrome-devtools. Includes 14 custom commands, 18 specialized agents, 3 project management skills, and workflow automation hooks.",
+  "author": {
+    "name": "Kenji"
+  },
+  "keywords": [
+    "fullstack",
+    "nextjs",
+    "supabase",
+    "playwright",
+    "browser-automation",
+    "workflow",
+    "productivity",
+    "development"
+  ],
+  "license": "MIT"
+}
